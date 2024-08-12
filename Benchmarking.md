@@ -29,9 +29,3 @@
 - **Planification et Dépendances :** Les capacités du système à gérer la planification des tâches et les dépendances entre elles.
 
 - **Observabilité et Monitoring :** Les outils et fonctionnalités disponibles pour surveiller l'exécution des workflows et diagnostiquer les problèmes.
-
-### Remarques Spécifiques
-
-**Azure Logic Apps** est un service intégré dans Azure qui permet de créer des workflows avec une interface graphique conviviale et de nombreux connecteurs pour intégrer divers services Azure et tiers. Il est particulièrement adapté aux organisations utilisant l'écosystème Azure pour la gestion de leurs processus métiers et l'automatisation des tâches.
-
-En fonction de votre infrastructure existante, des outils que vous utilisez déjà, et de vos besoins en matière d'automatisation et de gestion de processus, chaque outil présente des avantages uniques à considérer.
